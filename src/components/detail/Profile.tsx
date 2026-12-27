@@ -1,5 +1,6 @@
 import { open } from '@tauri-apps/plugin-shell'
 import { invoke } from '@tauri-apps/api/core'
+import DOMPurify from 'dompurify'
 import generator, { Entity, MegalodonInterface } from 'megalodon'
 import { BsThreeDotsVertical, BsChevronLeft, BsX } from 'react-icons/bs'
 import { Button, Content, Dropdown, IconButton, Nav, Popover, useToaster, Whisper, Header } from 'rsuite'
@@ -318,7 +319,7 @@ const Profile: React.FC<Props> = props => {
             </div>
             <div className="bio">
               <div
-                dangerouslySetInnerHTML={{ __html: user.note }}
+                dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(user.note) }}
                 style={{ overflow: 'hidden', wordBreak: 'break-word' }}
                 onClick={onClick}
               />
