@@ -1,4 +1,5 @@
 import generator, { Entity, MegalodonInterface } from 'megalodon'
+import DOMPurify from 'dompurify'
 import { useEffect, useState } from 'react'
 import { FormattedMessage } from 'react-intl'
 import { Button, Carousel, Modal } from 'rsuite'
@@ -44,7 +45,7 @@ export default function Announcements(props: Props) {
         <Carousel placement="bottom" shape="bar" onSelect={onSelect}>
           {announcements.map((announcement, index) => (
             <div key={index}>
-              <div dangerouslySetInnerHTML={{ __html: announcement.content }} style={{ padding: '1em' }} />
+              <div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(announcement.content) }} style={{ padding: '1em' }} />
             </div>
           ))}
         </Carousel>

@@ -4,6 +4,7 @@ import { Avatar, Button, HStack, toaster, Notification } from 'rsuite'
 import { Icon } from '@rsuite/icons'
 import { BsStar, BsArrowRepeat, BsMenuUp, BsHouseDoor, BsPaperclip, BsPencil } from 'react-icons/bs'
 import { open } from '@tauri-apps/plugin-shell'
+import DOMPurify from 'dompurify'
 
 import Time from '@src/components/utils/Time'
 import emojify from '@src/utils/emojify'
@@ -55,7 +56,7 @@ const actionIcon = (notification: Entity.Notification) => {
         if (notification.reaction.url) {
           return <img src={notification.reaction.url} style={{ height: '16px' }} />
         } else {
-          return <span dangerouslySetInnerHTML={{ __html: notification.reaction.name }} />
+          return <span dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(notification.reaction.name) }} />
         }
       } else {
         return null
