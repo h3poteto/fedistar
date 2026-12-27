@@ -3118,9 +3118,9 @@ dependencies = [
 
 [[package]]
 name = "megalodon"
-version = "1.3.0"
+version = "2.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "587451a0c364a4b14d38a3f3cf076174a6646cce62946de4702d3a0e8bd757dc"
+checksum = "7efae3f26d5d1a7996ce1d3a6309d78870226dc608e19daa7f0840a6182aae4d"
 dependencies = [
  "async-trait",
  "chrono",
