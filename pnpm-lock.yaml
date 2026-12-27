@@ -54,8 +54,8 @@ importers:
         specifier: ^5.6.0
         version: 5.6.0
       megalodon:
-        specifier: 10.3.1
-        version: 10.3.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: 11.0.0
+        version: 11.0.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.28.0(supports-color@8.1.1))(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2)
@@ -1872,10 +1872,6 @@ packages:
     resolution: {integrity: sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw==}
     engines: {node: '>=14'}
 
-  form-data@4.0.5:
-    resolution: {integrity: sha512-8RipRLol37bNs2bhoV67fiTEvdTrbMUYcFTiy3+wuuOnUog2QBHCZWXDRijWQfAkhBj2Uf5UnVaiWwA5vdd82w==}
-    engines: {node: '>= 6'}
-
   form-data@4.0.6:
     resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
     engines: {node: '>= 6'}
@@ -2489,8 +2485,8 @@ packages:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
 
-  megalodon@10.3.1:
-    resolution: {integrity: sha512-97cFLLcYrH4Fh79hwJjCmcbSJNV8Z8QTNj9NbZmcfunuUG77ZZqRkRSVLD9P8uQl4p3pUzhPJG0eKjD+rojPcA==}
+  megalodon@11.0.0:
+    resolution: {integrity: sha512-cFyIXp2VymBhV+zUOwO5u6IUvd339qAK+fTnmU+CQwCmRcNeLz2rZd+IGWJoJhoYTpRhKfQnZUMy3iyKY+/QTg==}
     engines: {node: '>=22.21.1'}
 
   memoize-one@5.2.1:
@@ -5213,14 +5209,6 @@ snapshots:
       cross-spawn: 7.0.6
       signal-exit: 4.1.0
 
-  form-data@4.0.5:
-    dependencies:
-      asynckit: 0.4.0
-      combined-stream: 1.0.8
-      es-set-tostringtag: 2.1.0
-      hasown: 2.0.2
-      mime-types: 2.1.35
-
   form-data@4.0.6:
     dependencies:
       asynckit: 0.4.0
@@ -6076,14 +6064,14 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  megalodon@10.3.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
+  megalodon@11.0.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@badgateway/oauth2-client': 2.4.2
       '@types/ws': 8.18.1
       axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       dayjs: 1.11.23
       events: 3.3.0
-      form-data: 4.0.5
+      form-data: 4.0.6
       isomorphic-ws: 5.0.0(ws@8.22.0)
       object-assign-deep: 0.4.0
       uuid: 11.1.0
