@@ -1,5 +1,5 @@
-import { Header, Button, Content, List } from 'rsuite'
-import { BsX, BsChevronLeft, BsListUl, BsPencil, BsPlus } from 'react-icons/bs'
+import { Header, Button, Content, List, Modal } from 'rsuite'
+import { BsX, BsChevronLeft, BsListUl, BsPencil, BsPlus, BsTrash } from 'react-icons/bs'
 import { Icon } from '@rsuite/icons'
 import { useRouter } from 'next/router'
 import { useEffect, useState } from 'react'
@@ -22,6 +22,7 @@ export default function ListsDetail(props: Props) {
 
   const [client, setClient] = useState<MegalodonInterface | null>(null)
   const [lists, setLists] = useState<Array<Entity.List>>([])
+  const [deleteTarget, setDeleteTarget] = useState<string | null>(null)
 
   useEffect(() => {
     if (!router.query.account_id || !router.query.server_id) return
@@ -37,12 +38,17 @@ export default function ListsDetail(props: Props) {
 
   useEffect(() => {
     if (!client) return
+    setDeleteTarget(null)
     const f = async () => {
-      const res = await client.getLists()
-      setLists(res.data)
+      await reload()
     }
     f()
   }, [client, props.reloadCounter])
+
+  const reload = async () => {
+    const res = await client.getLists()
+    setLists(res.data)
+  }
 
   const back = () => {
     router.back()
@@ -50,6 +56,12 @@ export default function ListsDetail(props: Props) {
 
   const close = () => {
     router.push({ query: {} })
+  }
+
+  const deleteList = async (id: string) => {
+    await client.deleteList(id)
+    setDeleteTarget(null)
+    await reload()
   }
 
   return (
@@ -90,6 +102,7 @@ export default function ListsDetail(props: Props) {
                   </div>
                   <div style={{ paddingRight: '1em', cursor: 'pointer' }}>
                     <Icon as={BsPencil} onClick={() => props.openListMemberships(list, client)} />
+                    <Icon as={BsTrash} color="red" style={{ marginLeft: '8px' }} onClick={() => setDeleteTarget(list.id)} />
                   </div>
                 </div>
               </List.Item>
@@ -100,6 +113,26 @@ export default function ListsDetail(props: Props) {
           </Button>
         </div>
       </Content>
+      <Modal role="alertdialog" open={deleteTarget !== null} onClose={() => setDeleteTarget(null)} size="xs">
+        <Modal.Body>
+          <FormattedMessage id="lists.delete_confirm.confirm_text" />{' '}
+        </Modal.Body>
+        <Modal.Footer>
+          <Button
+            appearance="primary"
+            type="submit"
+            color="red"
+            onClick={() => {
+              deleteList(deleteTarget)
+            }}
+          >
+            <FormattedMessage id="lists.delete_confirm.delete" />
+          </Button>
+          <Button onClick={() => setDeleteTarget(null)}>
+            <FormattedMessage id="lists.delete_confirm.cancel" />
+          </Button>
+        </Modal.Footer>
+      </Modal>
     </>
   )
 }
