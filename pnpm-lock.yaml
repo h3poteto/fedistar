@@ -75,8 +75,8 @@ importers:
         specifier: ^12.2.4
         version: 12.2.4(@types/react@19.3.4)(react@19.3.1)
       react-virtuoso:
-        specifier: 4.18.27
-        version: 4.18.27(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 4.18.28
+        version: 4.18.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       rsuite:
         specifier: 6.2.5
         version: 6.2.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2803,8 +2803,8 @@ packages:
     peerDependencies:
       react: '>=16.8.0'
 
-  react-virtuoso@4.18.27:
-    resolution: {integrity: sha512-nrl48wODTsZH3OE9YVbKlgm2wjOP/sMArWAuM0xCEu2vfmJyNfC4847TUityf6qWqk1UcGcfygF0lcSQ33CaPA==}
+  react-virtuoso@4.18.28:
+    resolution: {integrity: sha512-l0bLs7iqt8Qho2W/5/AAJKr9eyJZXpn6AoHZnA1kVVmExSRA/ykHZF50u/3Ln1Es3LrVZiTNVrCY/TTat4IHdg==}
     peerDependencies:
       react: '>=16 || >=17 || >= 18 || >= 19'
       react-dom: '>=16 || >=17 || >= 18 || >=19'
@@ -6387,7 +6387,7 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  react-virtuoso@4.18.27(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-virtuoso@4.18.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
