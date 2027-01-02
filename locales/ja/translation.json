@@ -366,5 +366,17 @@
   "list_memberships": {
     "title": "リストメンバー管理",
     "search_placeholder": "フォローしている人の中から検索"
+  },
+  "add_list": {
+    "title": "Add list",
+    "name": "Name",
+    "create": "Create"
+  },
+  "lists": {
+    "delete_confirm": {
+      "confirm_text": "Are you sure you want to delete this list?",
+      "delete": "Delete",
+      "cancel": "Cancel"
+    }
   }
 }
