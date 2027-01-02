@@ -366,5 +366,17 @@
   "list_memberships": {
     "title": "列表成员",
     "search_placeholder": "搜索您关注的人"
+  },
+  "add_list": {
+    "title": "Add list",
+    "name": "Name",
+    "create": "Create"
+  },
+  "lists": {
+    "delete_confirm": {
+      "confirm_text": "Are you sure you want to delete this list?",
+      "delete": "Delete",
+      "cancel": "Cancel"
+    }
   }
 }
