@@ -72,8 +72,8 @@ importers:
         specifier: ^5.7.0
         version: 5.7.0(react@19.3.1)
       react-intl:
-        specifier: ^12.2.4
-        version: 12.2.4(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^13.0.1
+        version: 13.0.1(@types/react@19.3.4)(react@19.3.1)
       react-virtuoso:
         specifier: 4.18.28
         version: 4.18.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -426,14 +426,14 @@ packages:
   '@formatjs/fast-memoize@3.1.8':
     resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
 
-  '@formatjs/icu-messageformat-parser@3.5.23':
-    resolution: {integrity: sha512-iB1fYfhtSGd8uH9A8b1m01Ujcv6QtQnJasefP3jPApmz72L/zNipzf3BdoinTMd1xuviVChjUJWL60iTwjUQ+w==}
+  '@formatjs/icu-messageformat-parser@3.5.24':
+    resolution: {integrity: sha512-1gjHwcQ+lAWoWcUbMYT8CMq+IRLJUsrHduWgeHrLpySeY5EugD5yIEIcwgysPM3rvnC1OL2Vbxg5Al03igGidg==}
 
-  '@formatjs/icu-skeleton-parser@2.1.13':
-    resolution: {integrity: sha512-IdAJ9NrHn7AF0zqncD9UpxQozTYyJtbwwrZnJMEKVxTcOOXtVkUb2XYTpNOGTAv58NCsk0rjRB9G+i2SvBmGAQ==}
+  '@formatjs/icu-skeleton-parser@2.2.0':
+    resolution: {integrity: sha512-aFO/ICKVRpulG8b4dIh5cIGwmV1WoYcWyQPWaf4NNg5THV6dt1audtbXiN7P18sviOBy5hOj9J024gwWZ+O0gQ==}
 
-  '@formatjs/intl@6.2.2':
-    resolution: {integrity: sha512-ZWewwBd+9gEnRr14FJ6JQmt7eg09XpGSbBQffVfVmsvFrh3vuk0STnLm8cg11YNOSJIPUsnbwCV7tD3o3ehbTQ==}
+  '@formatjs/intl@6.2.4':
+    resolution: {integrity: sha512-fe9e24cF21QicI8SVZV7XT1/Av2DBcRPuUOJXSCcqMwTa01IrvvCQOFlMjCGlv0qVoe/DfYfq27hqxm2t9AShA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2084,8 +2084,8 @@ packages:
     resolution: {integrity: sha512-4gd7VpWNQNB4UKKCFFVcp1AVv+FMOgs9NKzjHKusc8jTMhd5eL1NqQqOpE0KzMds804/yHlglp3uxgluOqAPLw==}
     engines: {node: '>= 0.4'}
 
-  intl-messageformat@12.2.2:
-    resolution: {integrity: sha512-tDkCDsIeW9iuvFeowjsbwmGZbYUbnqVkanDlgkzUZl1H5Um7Tp7OJEHNeUpW5MQo5MxEM2XzPt8IZJ5TFv47YQ==}
+  intl-messageformat@13.1.0:
+    resolution: {integrity: sha512-vAhf1xI1ySo58j4X7V/rAMK/cjG5+wGWOp1UApHPEW9hFx2lZSFRmg0BGBca4QBNZrSphYR3sUM1PN0L3ekyJg==}
 
   is-array-buffer@3.0.5:
     resolution: {integrity: sha512-DDfANUiiG2wC1qawP66qlTugJeL5HyzMpfr8lLK+jMQirGzNod0B12cFB/9q838Ru27sBwfw78/rdoU7RERz6A==}
@@ -2777,8 +2777,8 @@ packages:
     peerDependencies:
       react: '*'
 
-  react-intl@12.2.4:
-    resolution: {integrity: sha512-H/OAOsYBVwSGcQjJ9QfLy8CRPaj5BgT4kQWdtTqIiBagUhqqDGA0JrhUnRB/dGwT03cqVaRJFfRBxbiIeXA0Ow==}
+  react-intl@13.0.1:
+    resolution: {integrity: sha512-vIehu+rLKMpFgrov9gJ41RbZk8kBbnlClx34zmUiIDIEg5FHdqU/sxCpeujVcmPgSyESCwwyWodLPRSf5puGeA==}
     peerDependencies:
       '@types/react': '>=18.0.0'
       react: '>=18.0.0'
@@ -3668,17 +3668,17 @@ snapshots:
 
   '@formatjs/fast-memoize@3.1.8': {}
 
-  '@formatjs/icu-messageformat-parser@3.5.23':
+  '@formatjs/icu-messageformat-parser@3.5.24':
     dependencies:
-      '@formatjs/icu-skeleton-parser': 2.1.13
+      '@formatjs/icu-skeleton-parser': 2.2.0
 
-  '@formatjs/icu-skeleton-parser@2.1.13': {}
+  '@formatjs/icu-skeleton-parser@2.2.0': {}
 
-  '@formatjs/intl@6.2.2':
+  '@formatjs/intl@6.2.4':
     dependencies:
       '@formatjs/fast-memoize': 3.1.8
-      '@formatjs/icu-messageformat-parser': 3.5.23
-      intl-messageformat: 12.2.2
+      '@formatjs/icu-messageformat-parser': 3.5.24
+      intl-messageformat: 13.1.0
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -5448,10 +5448,10 @@ snapshots:
       hasown: 2.0.2
       side-channel: 1.1.0
 
-  intl-messageformat@12.2.2:
+  intl-messageformat@13.1.0:
     dependencies:
       '@formatjs/fast-memoize': 3.1.8
-      '@formatjs/icu-messageformat-parser': 3.5.23
+      '@formatjs/icu-messageformat-parser': 3.5.24
 
   is-array-buffer@3.0.5:
     dependencies:
@@ -6365,12 +6365,12 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  react-intl@12.2.4(@types/react@19.3.4)(react@19.3.1):
+  react-intl@13.0.1(@types/react@19.3.4)(react@19.3.1):
     dependencies:
-      '@formatjs/icu-messageformat-parser': 3.5.23
-      '@formatjs/intl': 6.2.2
+      '@formatjs/icu-messageformat-parser': 3.5.24
+      '@formatjs/intl': 6.2.4
       '@types/react': 19.3.4
-      intl-messageformat: 12.2.2
+      intl-messageformat: 13.1.0
       react: 19.3.1
 
   react-is@16.13.1: {}
