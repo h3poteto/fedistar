@@ -6,7 +6,11 @@ const nextConfig = {
   images: {
     unoptimized: true
   },
-  turbopack: {}
+  turbopack: {},
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false
+  }
 }
 
 module.exports = nextConfig
