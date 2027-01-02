@@ -78,8 +78,8 @@ importers:
         specifier: 4.18.28
         version: 4.18.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       rsuite:
-        specifier: 6.2.5
-        version: 6.2.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 6.3.1
+        version: 6.3.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       sanitize-html:
         specifier: ^2.19.0
         version: 2.19.0
@@ -2458,8 +2458,8 @@ packages:
   lodash.memoize@4.1.2:
     resolution: {integrity: sha512-t7j+NzmgnQzTAYXcsHYLgimltOV1MXHtlOWf6GjL9Kj8GK5FInw5JotxvbOs+IvV1/Dzo04/fCGfLVs7aXb4Ag==}
 
-  lodash@4.17.21:
-    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+  lodash@4.18.1:
+    resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
 
   loose-envify@1.4.0:
     resolution: {integrity: sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q==}
@@ -2848,14 +2848,14 @@ packages:
   rrweb-cssom@0.8.0:
     resolution: {integrity: sha512-guoltQEx+9aMf2gDZ0s62EcV8lsXR+0w8915TC3ITdn2YueuNjdAYh/levpU9nFaoChh9RUS5ZdQMrKfVEN9tw==}
 
-  rsuite-table@5.19.2:
-    resolution: {integrity: sha512-0mnAuvTlDjNGo3FTWqIMdlCP2+gx8NJiMYJnGvOoYMt/kcxRsWzayQRrywc2cvnHTEOjMIQFi2uHYfie0irAHg==}
+  rsuite-table@5.19.3:
+    resolution: {integrity: sha512-SnJKSeQ+MWqtofqM7LDWgkWIceONgabUzLeLyGrGWtdI9hf0y2kxYYlMRfEtBsiJthlez1dhFfOjbEJJSsitlQ==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
 
-  rsuite@6.2.5:
-    resolution: {integrity: sha512-53A+M7LUxoPaq09DLtbvl50jBnFpW9qAxeHouJaToxt91XiwTbni6d7G6fAK8fZDsCxV2VtKilDNYtuHXLIAqw==}
+  rsuite@6.3.1:
+    resolution: {integrity: sha512-/B7kZuacQFjba+SqlNKqFnjAc9WXPKKxMbNxuqm2+Th22Vaht+B+AaqoMEPiY6NB+dLC513bEFaSmK6L92jaGg==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -2891,8 +2891,8 @@ packages:
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
-  schema-typed@2.4.2:
-    resolution: {integrity: sha512-4eYZiheiPps+I7JEKrhm/S8OIPncXqY0lKQbvI/Agn9QMJUQ3cgfFZ2spy4Ta9Qr3xLYB3/qj4wGbsNcVwEO/w==}
+  schema-typed@2.4.4:
+    resolution: {integrity: sha512-7Oa5skCCSI1aZbmNblMvKOE20BMfzlbopIKeYW/NjMKiXhOQ/FYrCzBUCPV6VBgLz66y9GcwYHKr54br19DwGQ==}
 
   semver@6.3.1:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
@@ -6038,7 +6038,7 @@ snapshots:
 
   lodash.memoize@4.1.2: {}
 
-  lodash@4.17.21: {}
+  lodash@4.18.1: {}
 
   loose-envify@1.4.0:
     dependencies:
@@ -6431,17 +6431,17 @@ snapshots:
 
   rrweb-cssom@0.8.0: {}
 
-  rsuite-table@5.19.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  rsuite-table@5.19.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.2
       '@juggle/resize-observer': 3.4.0
       classnames: 2.3.2
       dom-lib: 3.3.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  rsuite@6.2.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  rsuite@6.3.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.2
       '@juggle/resize-observer': 3.4.0
@@ -6451,14 +6451,14 @@ snapshots:
       classnames: 2.3.2
       date-fns: 4.1.0
       dom-lib: 3.3.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-textarea-autosize: 8.5.9(@types/react@19.3.4)(react@19.3.1)
       react-use-set: 1.0.0(react@19.3.1)
       react-window: 1.8.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      rsuite-table: 5.19.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      schema-typed: 2.4.2
+      rsuite-table: 5.19.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      schema-typed: 2.4.4
     transitivePeerDependencies:
       - '@types/react'
 
@@ -6505,9 +6505,9 @@ snapshots:
 
   scheduler@0.28.0: {}
 
-  schema-typed@2.4.2:
+  schema-typed@2.4.4:
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
 
   semver@6.3.1: {}
 
