@@ -366,5 +366,17 @@
   "list_memberships": {
     "title": "리스트 멤버 관리",
     "search_placeholder": "팔로우 중인 사람들에서 검색"
+  },
+  "add_list": {
+    "title": "Add list",
+    "name": "Name",
+    "create": "Create"
+  },
+  "lists": {
+    "delete_confirm": {
+      "confirm_text": "Are you sure you want to delete this list?",
+      "delete": "Delete",
+      "cancel": "Cancel"
+    }
   }
 }
