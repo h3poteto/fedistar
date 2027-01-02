@@ -1,5 +1,5 @@
 import { Header, Button, Content, List } from 'rsuite'
-import { BsX, BsChevronLeft, BsListUl, BsPencil } from 'react-icons/bs'
+import { BsX, BsChevronLeft, BsListUl, BsPencil, BsPlus } from 'react-icons/bs'
 import { Icon } from '@rsuite/icons'
 import { useRouter } from 'next/router'
 import { useEffect, useState } from 'react'
@@ -12,6 +12,8 @@ import { FormattedMessage, useIntl } from 'react-intl'
 
 type Props = {
   openListMemberships: (list: Entity.List, client: MegalodonInterface) => void
+  openAddList: (client: MegalodonInterface) => void
+  reloadCounter: number
 }
 
 export default function ListsDetail(props: Props) {
@@ -40,7 +42,7 @@ export default function ListsDetail(props: Props) {
       setLists(res.data)
     }
     f()
-  }, [client])
+  }, [client, props.reloadCounter])
 
   const back = () => {
     router.back()
@@ -68,30 +70,35 @@ export default function ListsDetail(props: Props) {
         </div>
       </Header>
       <Content style={{ height: '100%', backgroundColor: 'var(--rs-bg-card)' }}>
-        <List style={{ height: '100%' }}>
-          {lists.map((list, index) => (
-            <List.Item key={index}>
-              <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                <div
-                  style={{ display: 'flex', alignItems: 'center', cursor: 'pointer' }}
-                  onClick={() =>
-                    router.push({ query: { list_id: list.id, server_id: router.query.server_id, account_id: router.query.account_id } })
-                  }
-                >
-                  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', padding: '0 1em' }}>
-                    <Icon as={BsListUl} />
+        <div>
+          <List style={{ height: '100%' }}>
+            {lists.map((list, index) => (
+              <List.Item key={index}>
+                <div style={{ display: 'flex', justifyContent: 'space-between' }}>
+                  <div
+                    style={{ display: 'flex', alignItems: 'center', cursor: 'pointer' }}
+                    onClick={() =>
+                      router.push({ query: { list_id: list.id, server_id: router.query.server_id, account_id: router.query.account_id } })
+                    }
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', padding: '0 1em' }}>
+                      <Icon as={BsListUl} />
+                    </div>
+                    <div>
+                      <div>{list.title}</div>
+                    </div>
                   </div>
-                  <div>
-                    <div>{list.title}</div>
+                  <div style={{ paddingRight: '1em', cursor: 'pointer' }}>
+                    <Icon as={BsPencil} onClick={() => props.openListMemberships(list, client)} />
                   </div>
                 </div>
-                <div style={{ paddingRight: '1em', cursor: 'pointer' }}>
-                  <Icon as={BsPencil} onClick={() => props.openListMemberships(list, client)} />
-                </div>
-              </div>
-            </List.Item>
-          ))}
-        </List>
+              </List.Item>
+            ))}
+          </List>
+          <Button appearance="default" style={{ width: '100%' }} onClick={() => props.openAddList(client)}>
+            <Icon as={BsPlus} />
+          </Button>
+        </div>
       </Content>
     </>
   )

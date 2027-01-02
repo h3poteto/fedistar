@@ -28,6 +28,7 @@ import FromOtherAccount from '@src/components/fromOtherAccount/FromOtherAccount'
 import Announcements from '@src/components/announcements/Announcements'
 import ListMemberships from '@src/components/listMemberships/ListMemberships'
 import AddListMember from '@src/components/addListMember/AddListMember'
+import AddList from '@src/components/addList/add'
 import { useIntl } from 'react-intl'
 import { Context } from '@src/i18n'
 import Search from '@src/components/search/Search'
@@ -274,6 +275,11 @@ function App() {
         client={modalState.addListMember.client}
         close={() => dispatch({ target: 'addListMember', value: false, object: null, client: null })}
       />
+      <AddList
+        opened={modalState.addList.opened}
+        client={modalState.addList.client}
+        close={() => dispatch({ target: 'addList', value: false, object: modalState.addList.reloadCounter + 1, client: null })}
+      />
       {/** Modals **/}
 
       <Container style={{ height: '100%' }}>
@@ -338,7 +344,9 @@ function App() {
           openAddListMember={(user: Entity.Account, client: MegalodonInterface) => {
             dispatch({ target: 'addListMember', value: true, object: user, client: client })
           }}
+          openAddList={(client: MegalodonInterface) => dispatch({ target: 'addList', value: true, client: client })}
           behavior={behavior}
+          listsReloadCounter={modalState.addList.reloadCounter}
         />
       </Container>
     </div>
@@ -388,6 +396,11 @@ type ModalState = {
     object: Entity.Account | null
     client: MegalodonInterface | null
   }
+  addList: {
+    opened: boolean
+    client: MegalodonInterface | null
+    reloadCounter: number
+  }
 }
 
 const initialModalState: ModalState = {
@@ -429,6 +442,11 @@ const initialModalState: ModalState = {
     opened: false,
     object: null,
     client: null
+  },
+  addList: {
+    opened: false,
+    client: null,
+    reloadCounter: 0
   }
 }
 
@@ -455,6 +473,8 @@ const modalReducer = (
       return { ...current, listMemberships: { opened: action.value, object: action.object, client: action.client } }
     case 'addListMember':
       return { ...current, addListMember: { opened: action.value, object: action.object, client: action.client } }
+    case 'addList':
+      return { ...current, addList: { opened: action.value, reloadCounter: action.object as number, client: action.client } }
     default:
       return current
   }

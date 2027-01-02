@@ -19,8 +19,10 @@ type Props = {
   openFromOtherAccount: (status: Entity.Status) => void
   openListMemberships: (list: Entity.List, client: MegalodonInterface) => void
   openAddListMember: (user: Entity.Account, client: MegalodonInterface) => void
+  openAddList: (client: MegalodonInterface) => void
   locale: string
   behavior: Behavior
+  listsReloadCounter: number
 }
 
 const Detail: React.FC<Props> = props => {
@@ -89,7 +91,13 @@ const Detail: React.FC<Props> = props => {
             behavior={props.behavior}
           />
         )}
-        {target === 'lists' && <ListsDetail openListMemberships={props.openListMemberships} />}
+        {target === 'lists' && (
+          <ListsDetail
+            openListMemberships={props.openListMemberships}
+            openAddList={props.openAddList}
+            reloadCounter={props.listsReloadCounter}
+          />
+        )}
         {target === 'list' && (
           <ListDetail
             openMedia={props.openMedia}
