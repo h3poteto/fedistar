@@ -366,5 +366,17 @@
   "list_memberships": {
     "title": "Listar associações",
     "search_placeholder": "Pesquisar entre as pessoas que você segue"
+  },
+  "add_list": {
+    "title": "Add list",
+    "name": "Name",
+    "create": "Create"
+  },
+  "lists": {
+    "delete_confirm": {
+      "confirm_text": "Are you sure you want to delete this list?",
+      "delete": "Delete",
+      "cancel": "Cancel"
+    }
   }
 }
