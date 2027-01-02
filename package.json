@@ -71,7 +71,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react": "^7.37.5",
     "globals": "^17.15.1",
-    "jest": "^30.4.2",
+    "jest": "^30.5.2",
     "jsdom": "^26.1.0",
     "sass": "^1.109.0",
     "ts-jest": "^29.4.16",
