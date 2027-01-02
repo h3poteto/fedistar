@@ -366,5 +366,10 @@
   "list_memberships": {
     "title": "List memberships",
     "search_placeholder": "Search among people you follow"
+  },
+  "add_list": {
+    "title": "Add list",
+    "name": "Name",
+    "create": "Create"
   }
 }
